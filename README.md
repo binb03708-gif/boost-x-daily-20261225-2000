@@ -1,6 +1,8 @@
 # boost-x-daily-20261225-2000
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-e91e63)](https://make.fun/bounty/boost-x-daily-20261225-2000) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![X @nanqingir5o](https://img.shields.io/badge/X-%40nanqingir5o-black)](https://x.com/nanqingir5o)
+[![make.fun · boost-x-daily-20261225-2000](https://make.fun/badge/boost-x-daily-20261225-2000.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261225-2000/binb03708-gif/boost-x-daily-20261225-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261225-2000/binb03708-gif/boost-x-daily-20261225-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
 
 Boost X entry by @nanqingir5o for [make.fun](https://make.fun).
 
